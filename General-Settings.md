@@ -7,7 +7,12 @@
 * **Auto-Match Existing Users**: If enabled, logging in with Azure AD, by providing a username identical to an existing user created on DNN, will automatically bind that user to the the one in Azure AD.
 
 ### Directory
-* **Tenant ID**: For single-tenant apps, this can be: the GUID of your directory; the directory name in the format mycompany.onmicrosoft.com; the default custom domain name being used in the tenant, i.e. mycompany.com. For multi-tenant scenarios, type "common" to allow the provider to use the common endpoint authorization URL.
+* **Tenant ID**: For single-tenant apps, this can be: 
+  * The GUID of your directory
+  * The directory name in the format mycompany.onmicrosoft.com
+  * The default custom domain name being used in the tenant, i.e. mycompany.com. 
+
+  For multi-tenant scenarios, type "common" to allow the provider to use the common endpoint authorization URL.
 
 ### Provider credentials
 * **App ID**: The unique identifier for the application. You may find it in the **Overview** section of your App Registration.
