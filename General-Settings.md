@@ -4,7 +4,7 @@
 * **Auto-Authorize Users After Login**: If enabled, automatically authorize users after login independently of the portal user registration settings.
 * **Auto-Match Existing Users**: If enabled, logging in with Azure AD, by providing a username identical to an existing user created on DNN, will automatically bind that user to the the one in Azure AD.
 
-### Directory
+## Directory
 * **Tenant ID**: For single-tenant apps, this can be: 
   * The GUID of your directory
   * The directory name in the format mycompany.onmicrosoft.com
@@ -12,7 +12,7 @@
 
   For multi-tenant scenarios, type "common" to allow the provider to use the common endpoint authorization URL.
 
-### Provider credentials
+## Provider credentials
 * **App ID**: The unique identifier for the application. You may find it in the **Overview** section of your App Registration.
 * **Secret**: This is the application's **Secret Key**. You may find it in the **Certificates & secrets** section in your App Registration.
 * **Redirect Uri**: The redirect URI after a successful login. If it isn't specified, the user will be redirected to the page originating the login redirection.
