@@ -1,5 +1,3 @@
-# General Settings
-
 * **Enabled**: Allows you to enable or disable the Azure Active Directory Authentication Provider for this portal.
 * **Use Global Settings**: If enabled, all the settings are applied to all portals on this deployment. Only Super Users can edit this setting.
 * **Auto-Redirect**: If enabled, the login page will automatically redirect to the Azure AD login page.
