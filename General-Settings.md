@@ -1,7 +1,7 @@
-* **Enabled**: Allows you to enable or disable the Azure Active Directory Authentication Provider for this portal.
-* **Use Global Settings**: If enabled, all the settings are applied to all portals on this deployment. Only Super Users can edit this setting.
+* **Enabled**: Allows you to enable or disable the Azure Active Directory Authentication Provider for the current portal.
+* **Use Global Settings**: If enabled, all the settings are applied to all portals on the deployment. Only Super Users can edit this setting.
 * **Auto-Redirect**: If enabled, the login page will automatically redirect to the Azure AD login page.
-* **Auto-Authorize Users After Login**: If enabled, automatically authorize users after login independently of the portal user registration settings.
+* **Auto-Authorize Users After Login**: If enabled, automatically authorize users after login independently of the portal's user registration settings.
 * **Auto-Match Existing Users**: If enabled, logging in with Azure AD, by providing a username identical to an existing user created on DNN, will automatically bind that user to the the one in Azure AD.
 
 ## Directory
@@ -14,7 +14,7 @@
 
 ## Provider credentials
 * **App ID**: The unique identifier for the application. You may find it in the **Overview** section of your App Registration.
-* **Secret**: This is the application's **Secret Key**. You may find it in the **Certificates & secrets** section in your App Registration.
+* **Secret**: This is the application's **Secret Key**. You may find it in the **Certificates & secrets** section of your App Registration.
 * **Redirect Uri**: The redirect URI after a successful login. If it isn't specified, the user will be redirected to the page originating the login redirection.
 * **On Auth Error Uri**: If specified, when an Azure AD authentication error happens, the user is redirected to the URL instead of showing the default DNN login page.
 
