@@ -1,5 +1,4 @@
 ## Welcome to the dnn.azureadprovider wiki!
-
 #### General Settings
 * [General settings](https://github.com/alendv/dnn.azureadprovider/wiki/General-Settings)
 #### Advanced settings
