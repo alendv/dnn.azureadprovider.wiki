@@ -1,7 +1,7 @@
 # Welcome to the dnn.azureadprovider wiki!
-Information about each settings page.
-* General settings
+
+* [General Settings](https://github.com/alendv/dnn.azureadprovider/wiki/General-Settings)
 * Advanced settings
-  * Synchronization
-  * More
+  * [Synchronization](https://github.com/alendv/dnn.azureadprovider/wiki/Advanced-Settings:-Synchronization)
+  * [More](https://github.com/alendv/dnn.azureadprovider/wiki/Advanced-Settings:-More)
 * Mappings
