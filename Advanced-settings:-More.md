@@ -1,12 +1,12 @@
 ## JWT Authorization
 This provider supports JWT authorization. If enabled, you can get a JWT token directly from the Azure AD API, and then call a DNN WebAPI controller.
-* **Enabled**: Enables JWT authorization for this portal
+* **Enabled**: Enables JWT authorization for this portal.
 * **Audiences**: Introduce the audiences to validate JWT tokens, separated by commas. If left empty, the Application Id will be used by default.
 
 ## API Resource
 If you are going to use the issued tokens to access an external WebAPI that uses Azure AD Authorization, you can specify the App ID URI and scopes that will be validated by the WebAPI.
-* **App ID Uri**: The App ID Uri of the external WebAPI, obtained from the Azure portal (i.e. https://mytenant.onmicrosoft.com/myapi/)
-* **Scopes**: The scopes separated by spaces, that will be include in the issued tokens, to be validated by the external WebAPI (i.e. "read write")
+* **App ID Uri**: The App ID Uri of the external WebAPI, obtained from the Azure portal (i.e. https://mytenant.onmicrosoft.com/myapi/).
+* **Scopes**: The scopes separated by spaces, that will be include in the issued tokens, to be validated by the external WebAPI (i.e. "read write").
 
 
 ## Authorization code
