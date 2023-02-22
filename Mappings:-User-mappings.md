@@ -1,0 +1,1 @@
+![User Mappings](https://github.com/davidjrh/dnn.azureadprovider/blob/master/docs/images/DNNAzureADv4_settings_mappings_user.png)
