@@ -41,3 +41,11 @@ public void OnTokenReceived(string authToken, HttpContext context)
     throw new SecurityTokenException($"The user is not authorized to log in to this environment");
 }
 ```
+
+### Installing your plug-in
+1. Make a DNN website and install version 4.2.0 or higher of the **dnn.azureadprovider** extension on it.
+2. Build the project and copy the DLL to the **bin** folder of your DNN website.
+3. Add the following line to the ``<appSettings>`` section of your website's **web.config** file.
+```
+<add key="LoginValidationProvider" value="YourPluginName.LoginValidation, YourPluginName" />
+```
